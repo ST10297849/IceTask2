@@ -1,0 +1,14 @@
+C:\Users\conna\OneDrive\Desktop\IceTask2\bin\Debug\net10.0\IceTask2.exe
+C:\Users\conna\OneDrive\Desktop\IceTask2\bin\Debug\net10.0\IceTask2.deps.json
+C:\Users\conna\OneDrive\Desktop\IceTask2\bin\Debug\net10.0\IceTask2.runtimeconfig.json
+C:\Users\conna\OneDrive\Desktop\IceTask2\bin\Debug\net10.0\IceTask2.dll
+C:\Users\conna\OneDrive\Desktop\IceTask2\bin\Debug\net10.0\IceTask2.pdb
+C:\Users\conna\OneDrive\Desktop\IceTask2\obj\Debug\net10.0\IceTask2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\conna\OneDrive\Desktop\IceTask2\obj\Debug\net10.0\IceTask2.AssemblyInfoInputs.cache
+C:\Users\conna\OneDrive\Desktop\IceTask2\obj\Debug\net10.0\IceTask2.AssemblyInfo.cs
+C:\Users\conna\OneDrive\Desktop\IceTask2\obj\Debug\net10.0\IceTask2.csproj.CoreCompileInputs.cache
+C:\Users\conna\OneDrive\Desktop\IceTask2\obj\Debug\net10.0\IceTask2.dll
+C:\Users\conna\OneDrive\Desktop\IceTask2\obj\Debug\net10.0\refint\IceTask2.dll
+C:\Users\conna\OneDrive\Desktop\IceTask2\obj\Debug\net10.0\IceTask2.pdb
+C:\Users\conna\OneDrive\Desktop\IceTask2\obj\Debug\net10.0\IceTask2.genruntimeconfig.cache
+C:\Users\conna\OneDrive\Desktop\IceTask2\obj\Debug\net10.0\ref\IceTask2.dll
